@@ -1,0 +1,1 @@
+print("Hello Fron Cloud EX-07")
